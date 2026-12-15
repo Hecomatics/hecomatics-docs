@@ -9,7 +9,6 @@ pilot runs at [app.hecomatics.com](https://app.hecomatics.com).
 | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | [User manual (PDF)](manual/hecomatics-user-manual.pdf)               | Every model type, sensitivity analysis, value of information, files and exports.             |
 | [Hecomatics with Claude (PDF)](claude/hecomatics-with-claude.pdf)    | How to connect Claude to your Hecomatics account.                                            |
-| [Model format references](model-format/)                             | How each model type is written when Claude works on it: [decision tree](model-format/decision-tree.md), [Markov cohort](model-format/cohort-state-transition.md), [partitioned survival](model-format/partitioned-survival.md), [Semi-Markov](model-format/semi-markov.md). |
 
 The user manual is a large file. If GitHub does not show it, use the download
 button on its page.
