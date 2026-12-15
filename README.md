@@ -30,7 +30,8 @@ needed; accounts are by invitation during the pilot.
 
 Copyright © 2026 Javad Taleshi. All rights reserved. Hecomatics™ is a trademark
 of Javad Taleshi. You may read, download and share these documents unchanged.
-The Hecomatics source code is private and is not licensed for reuse.
+The Hecomatics source code is private and is not licensed for reuse. The full notice is in
+[NOTICE.md](NOTICE.md).
 
 Examples in the platform and in these documents are illustrative. They are not
 clinical evidence or recommended values.
