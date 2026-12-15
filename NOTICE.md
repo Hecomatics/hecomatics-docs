@@ -11,8 +11,6 @@ is not an open-source release.
   and with this notice.
 - Do not change them, sell them, or present them as your own work without the
   owner's written permission.
-- The Claude skill in this repository may be used with your own Claude and your
-  own Hecomatics account. It gives no right to the Hecomatics platform itself.
 - The Hecomatics source code and the hosted service are not part of this
   repository and are not licensed for copying, redistribution or reuse.
 - Examples and defaults in the platform and in these documents are teaching
